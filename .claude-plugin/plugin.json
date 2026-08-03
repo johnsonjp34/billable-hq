@@ -1,0 +1,19 @@
+{
+  "name": "billable",
+  "version": "0.2.0",
+  "description": "Local-first billable-time tracking for Claude Code. Logs session activity via hooks, attributes time to clients, merges overlapping parallel sessions, and produces invoice-ready timesheets. No account, no cloud — your client data never leaves your machine.",
+  "author": {
+    "name": "Joshua Johnson"
+  },
+  "homepage": "https://github.com/johnsonjp34/billable-hq",
+  "license": "Apache-2.0",
+  "keywords": [
+    "time-tracking",
+    "billing",
+    "invoicing",
+    "freelance",
+    "consulting",
+    "timesheet",
+    "billable-hours"
+  ]
+}

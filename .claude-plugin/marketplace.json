@@ -1,0 +1,13 @@
+{
+  "name": "billable-hq",
+  "owner": {
+    "name": "Joshua Johnson"
+  },
+  "plugins": [
+    {
+      "name": "billable",
+      "source": ".",
+      "description": "Local-first billable-time tracking for Claude Code. Automatic session logging via hooks, client attribution, overlap-aware totals for parallel sessions, and invoice-ready timesheet exports."
+    }
+  ]
+}
